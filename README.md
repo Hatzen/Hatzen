@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 -->
 
 
-[![Language Statistics](https://github-readme-stats.vercel.app/api/top-langs/?username=Hatzen)](https://github.com/Hatzen)  &nbsp;&nbsp;  [![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=Hatzen)](https://github.com/Hatzen)
+[![Language Statistics](https://github-stats-extended.vercel.app/api/top-langs/?username=Hatzen)](https://github.com/Hatzen)  &nbsp;&nbsp;  [![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=Hatzen)](https://github.com/Hatzen)
