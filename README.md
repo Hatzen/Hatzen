@@ -15,30 +15,59 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-A little overview of some of my public projects 
-  
-Ready to use:
-- https://github.com/Hatzen/ChatKit-Compose
-- https://github.com/Hatzen/LibOQSTestApp
-- https://github.com/Hatzen/VaultOs
-- https://github.com/Hatzen/NFCDataLink
-- https://github.com/Hatzen/ProfilePictureGenerator
-- https://github.com/Hatzen/OpenJitLibProvider
-- https://github.com/Hatzen/stock_analyzer
-- https://github.com/Hatzen/SODevSalaryGuide
-- https://github.com/Hatzen/ParAnnoying-Releases
-  
-Outdated:
-- https://github.com/Hatzen/VaultOsLegacy
-- https://github.com/Hatzen/SOFanatic
-- https://github.com/Hatzen/BusinessPdfs
-- https://github.com/Hatzen/PrismatikRemote
-- https://github.com/Hatzen/EasyPeasyVPN
-  
-Stalled / POC / Learning: 
-- https://github.com/Hatzen/OnPinion
-- https://github.com/Hatzen/news_analyzer
-- https://github.com/Hatzen/protegard
-  
-NOTICE: Below statistics are biased through agentic Coding and forks as well as private repository listings.
+
+##### A little overview of some of my public projects 
+
+<table width="100%">
+<thead>
+<tr>
+<th width="33%" align="left">Ready to use</th>
+<th width="33%" align="left">Outdated</th>
+<th width="33%" align="left">Stalled / POC / Learning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+<p><a href="https://github.com/Hatzen/ChatKit-Compose"><strong>ChatKit-Compose</strong></a><br><sub>Android · Jetpack Compose · Chat UI</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/LibOQSTestApp"><strong>LibOQSTestApp</strong></a><br><sub>Android · Post-quantum cryptography · liboqs</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/VaultOs"><strong>VaultOs</strong></a><br><sub>Android · Air-gapped ROM · LineageOS</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/NFCDataLink"><strong>NFCDataLink</strong></a><br><sub>NFC · Data exchange</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/ProfilePictureGenerator"><strong>ProfilePictureGenerator</strong></a><br><sub>Graphics · Avatar generation</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/OpenJitLibProvider"><strong>OpenJitLibProvider</strong></a><br><sub>OpenJIT · Library provisioning</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/stock_analyzer"><strong>stock_analyzer</strong></a><br><sub>Finance · Stock analysis</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/SODevSalaryGuide"><strong>SODevSalaryGuide</strong></a><br><sub>Stack Overflow · Developer salaries · Data</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/ParAnnoying-Releases"><strong>ParAnnoying</strong></a><br><sub>Android · Air-gapped messaging</sub></p>
+</td>
+<td valign="top">
+<p><a href="https://github.com/Hatzen/VaultOsLegacy"><strong>VaultOsLegacy</strong></a><br><sub>Android · Legacy ROM</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/SOFanatic"><strong>SOFanatic</strong></a><br><sub>Legacy project</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/BusinessPdfs"><strong>BusinessPdfs</strong></a><br><sub>Business · PDF documents</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/PrismatikRemote"><strong>PrismatikRemote</strong></a><br><sub>Android · Remote control · Prismatik</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/EasyPeasyVPN"><strong>EasyPeasyVPN</strong></a><br><sub>Android · Ad-hoc VPN</sub></p>
+</td>
+<td valign="top">
+<p><a href="https://github.com/Hatzen/OnPinion"><strong>OnPinion</strong></a><br><sub>Opinions · Concept prototype</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/news_analyzer"><strong>news_analyzer</strong></a><br><sub>News · Data analysis</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/protegard"><strong>protegard</strong></a><br><sub>Security · Experiment</sub></p>
+</td>
+</tr>
+</tbody>
+</table>
+
 [![Language Statistics](https://github-stats-extended.vercel.app/api/top-langs/?username=Hatzen)](https://github.com/Hatzen)  &nbsp;&nbsp;  [![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=Hatzen)](https://github.com/Hatzen)
+###### NOTICE: Above statistics are biased through agentic Coding and forks as well as private repository listings.
