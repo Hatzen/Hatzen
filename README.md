@@ -31,8 +31,6 @@ Here are some ideas to get you started:
 <td valign="top">
 <p><a href="https://github.com/Hatzen/ChatKit-Compose"><strong>ChatKit-Compose</strong></a><br><sub>Android · Jetpack Compose · Chat UI</sub></p>
 <hr>
-<p><a href="https://github.com/Hatzen/LibOQSTestApp"><strong>LibOQSTestApp</strong></a><br><sub>Android · Post-quantum cryptography · liboqs</sub></p>
-<hr>
 <p><a href="https://github.com/Hatzen/VaultOs"><strong>VaultOs</strong></a><br><sub>Android · Air-gapped ROM · LineageOS</sub></p>
 <hr>
 <p><a href="https://github.com/Hatzen/NFCDataLink"><strong>NFCDataLink</strong></a><br><sub>NFC · Data exchange</sub></p>
@@ -40,8 +38,6 @@ Here are some ideas to get you started:
 <p><a href="https://github.com/Hatzen/ProfilePictureGenerator"><strong>ProfilePictureGenerator</strong></a><br><sub>Graphics · Avatar generation</sub></p>
 <hr>
 <p><a href="https://github.com/Hatzen/OpenJitLibProvider"><strong>OpenJitLibProvider</strong></a><br><sub>OpenJIT · Library provisioning</sub></p>
-<hr>
-<p><a href="https://github.com/Hatzen/stock_analyzer"><strong>stock_analyzer</strong></a><br><sub>Finance · Stock analysis</sub></p>
 <hr>
 <p><a href="https://github.com/Hatzen/SODevSalaryGuide"><strong>SODevSalaryGuide</strong></a><br><sub>Stack Overflow · Developer salaries · Data</sub></p>
 <hr>
@@ -59,9 +55,13 @@ Here are some ideas to get you started:
 <p><a href="https://github.com/Hatzen/EasyPeasyVPN"><strong>EasyPeasyVPN</strong></a><br><sub>Android · Ad-hoc VPN</sub></p>
 </td>
 <td valign="top">
-<p><a href="https://github.com/Hatzen/OnPinion"><strong>OnPinion</strong></a><br><sub>Opinions · Concept prototype</sub></p>
+<p><a href="https://github.com/Hatzen/LibOQSTestApp"><strong>LibOQSTestApp</strong></a><br><sub>Android · Post-quantum cryptography · liboqs</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/OnPinion"><strong>OnPinion</strong></a><br><sub>Mentimeter like · Concept prototype</sub></p>
 <hr>
 <p><a href="https://github.com/Hatzen/news_analyzer"><strong>news_analyzer</strong></a><br><sub>News · Data analysis</sub></p>
+<hr>
+<p><a href="https://github.com/Hatzen/stock_analyzer"><strong>stock_analyzer</strong></a><br><sub>Finance · Stock analysis</sub></p>
 <hr>
 <p><a href="https://github.com/Hatzen/protegard"><strong>protegard</strong></a><br><sub>Security · Experiment</sub></p>
 </td>
